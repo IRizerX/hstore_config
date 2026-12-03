@@ -3,7 +3,7 @@
   "api_base_url": "https://hstore.irizerxapis.com/api/v1",
   "app_update": {
     "latest_version_code": 2,
-    "latest_version_name": "2.0.0",
+    "latest_version_name": "2.0.1",
     "apk_download_url": "https://github.com/YOUR_USERNAME/hstore-config/releases/download/v1.0.0/hstore-v1.0.0.apk",
     "force_update": false,
     "changelog": "الإصدار الأول من متجر H Store."
